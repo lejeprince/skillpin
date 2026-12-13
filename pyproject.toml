@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillpin"
+version = "0.1.0"
+description = "Find and pin unpinned CLI executions in AI agent skill files"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Prince Eleje" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+skillpin = "skillpin:main"
+
+[tool.setuptools]
+py-modules = ["skillpin"]
