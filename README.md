@@ -64,8 +64,9 @@ it works as a CI gate.
 
 ## GitHub Action
 
-Copy `.github/workflows/skillpin.yml` into your repo and add a version
-manifest. The action installs the package and scans every `SKILL.md`.
+Copy `.github/workflows/skillpin.yml` into your repo, change the audit path
+from `tests/fixtures/good` to `.`, and drop the repository-specific `Run tests`
+step. The workflow installs the package and scans every `SKILL.md`.
 
 ## Development
 
